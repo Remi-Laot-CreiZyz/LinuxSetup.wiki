@@ -3,14 +3,14 @@
 ## Environment
 
 > sudo touch /etc/environment
-> sudo echo 'http_proxy="http://proxy.rd.francetelecom.fr:8080"' >> /etc/environment
-> sudo echo 'https_proxy="http://proxy.rd.francetelecom.fr:8080"' >> /etc/environment
-> sudo echo 'ftp_proxy="http://proxy.rd.francetelecom.fr:8080"' >> /etc/environment
+> sudo echo 'http_proxy="{HTTP_PROXY}"' >> /etc/environment
+> sudo echo 'https_proxy="{HTTPS_PROXY}"' >> /etc/environment
+> sudo echo 'ftp_proxy="{FTP_PROXY}"' >> /etc/environment
 
 ## Git
 
-> git config --global http.proxy http://proxy.rd.francetelecom.fr:8080
-> git config --global https.proxy http://proxy.rd.francetelecom.fr:8080
+> git config --global http.proxy {HTTP_PROXY}
+> git config --global https.proxy {HTTPS_PROXY}
 
 # Unset proxy
 
